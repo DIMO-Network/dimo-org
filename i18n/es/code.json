@@ -5500,5 +5500,206 @@
   },
   "footer.body.copyright": {
     "message": "© {year} DIMO® Todos los derechos reservados"
+  },
+  "customerStories.nextmove.stats.vehicles.label": {
+    "message": "Vehículos inscritos"
+  },
+  "customerStories.nextmove.stats.manufacturers.label": {
+    "message": "Fabricantes en una sola conexión"
+  },
+  "customerStories.nextmove.stats.days.label": {
+    "message": "Días de conducción real"
+  },
+  "customerStories.nextmove.stats.modelYears.label": {
+    "message": "Años de modelo entre el auto más antiguo y el más nuevo"
+  },
+  "customerStories.nextmove.glance.partner.term": {
+    "message": "Socio"
+  },
+  "customerStories.nextmove.glance.programOwner.term": {
+    "message": "Responsable del programa"
+  },
+  "customerStories.nextmove.glance.programOwner.value": {
+    "message": "Departamento de Transporte de Oregón (ODOT)"
+  },
+  "customerStories.nextmove.glance.useCase.term": {
+    "message": "Caso de uso"
+  },
+  "customerStories.nextmove.glance.useCase.value": {
+    "message": "Cobro por uso de carreteras (pago por milla)"
+  },
+  "customerStories.nextmove.glance.pilotWindow.term": {
+    "message": "Periodo del piloto"
+  },
+  "customerStories.nextmove.glance.pilotWindow.value": {
+    "message": "Del 1 al 31 de octubre de 2026 (un mes)"
+  },
+  "customerStories.nextmove.glance.vehicles.term": {
+    "message": "Vehículos inscritos"
+  },
+  "customerStories.nextmove.glance.vehicles.value": {
+    "message": "3 (Kia Telluride 2023, Subaru Outback 2023, Mini Cooper 2010)"
+  },
+  "customerStories.nextmove.steps.enroll.title": {
+    "message": "Inscripción y consentimiento"
+  },
+  "customerStories.nextmove.steps.enroll.description": {
+    "message": "Cada participante conectó su vehículo a DIMO y otorgó a NextMove acceso limitado a los datos que necesitaba el piloto. Los permisos son del propietario del vehículo, que puede revocarlos en cualquier momento."
+  },
+  "customerStories.nextmove.steps.capture.title": {
+    "message": "Registro de viajes verificados"
+  },
+  "customerStories.nextmove.steps.capture.description": {
+    "message": "Mientras los participantes conducían, DIMO registró los viajes y el kilometraje y los entregó a NextMove a través de las API de DIMO."
+  },
+  "customerStories.nextmove.steps.settle.title": {
+    "message": "Cálculo y liquidación"
+  },
+  "customerStories.nextmove.steps.settle.description": {
+    "message": "La plataforma de NextMove aplicó una tarifa por milla a las millas registradas y procesó pagos simulados. ODOT obtuvo una visión completa, del odómetro a la transacción."
+  },
+  "customerStories.nextmove.results.verifiedTrips.title": {
+    "message": "Viajes verificados"
+  },
+  "customerStories.nextmove.results.verifiedTrips.description": {
+    "message": "Kilometraje a nivel de viaje registrado en cada auto y entregado a NextMove con el permiso del propietario."
+  },
+  "customerStories.nextmove.results.simulatedPayments.title": {
+    "message": "Pagos simulados por uso de carreteras"
+  },
+  "customerStories.nextmove.results.simulatedPayments.description": {
+    "message": "Calculados y procesados por cada milla recorrida."
+  },
+  "customerStories.nextmove.results.oneDataModel.title": {
+    "message": "Un modelo de datos, tres marcas"
+  },
+  "customerStories.nextmove.results.oneDataModel.description": {
+    "message": "Un Kia Telluride 2023 y un Subaru Outback 2023 pasaron por el mismo modelo de datos y flujo de consentimiento que un Mini Cooper 2010: tres fabricantes y 13 años de modelo de diferencia."
+  },
+  "customerStories.nextmove.useCases.rental": {
+    "message": "Las empresas de alquiler de autos pueden cobrar por milla verificada y resolver disputas con registros a nivel de viaje en lugar de revisar el odómetro a mano."
+  },
+  "customerStories.nextmove.useCases.fleets": {
+    "message": "Las flotas, los DSP y los servicios de mensajería pueden automatizar el reembolso de kilometraje, los reportes fiscales y los cargos por uso de carreteras en vehículos de distintas edades, sin desplegar hardware."
+  },
+  "customerStories.nextmove.useCases.lendersInsurers": {
+    "message": "Los prestamistas y las aseguradoras de autos pueden fijar precios y suscribir pólizas con un kilometraje verificado que el propietario decide compartir."
+  },
+  "customerStories.nextmove.useCases.builders": {
+    "message": "Cualquier equipo que construya sobre DIMO obtiene una sola conexión a muchos vehículos, permisos controlados por el propietario, datos verificados y pagos integrados."
+  },
+  "customerStories.nextmove.hero.customerStory": {
+    "message": "Historia de cliente"
+  },
+  "customerStories.nextmove.hero.title": {
+    "message": "Pagar por milla, {span}"
+  },
+  "customerStories.nextmove.hero.titleHighlight": {
+    "message": "verificado por el auto"
+  },
+  "customerStories.nextmove.hero.subtitle": {
+    "message": "Cómo el DOT de Oregón y NextMove by Cintra probaron el cobro por uso de carreteras con DIMO"
+  },
+  "customerStories.nextmove.hero.date": {
+    "message": "3 de diciembre de 2026"
+  },
+  "customerStories.nextmove.hero.getDeveloperLicense": {
+    "message": "Obtener una licencia de desarrollador"
+  },
+  "customerStories.nextmove.hero.readOurDocumentation": {
+    "message": "Leer nuestra documentación"
+  },
+  "customerStories.nextmove.overview.lede": {
+    "message": "En octubre de 2026, NextMove by Cintra realizó con DIMO un piloto de un mes de cobro por uso de carreteras para el Departamento de Transporte de Oregón. Tres autos de tres fabricantes registraron viajes y NextMove procesó pagos simulados por milla sobre ellos. Cada propietario eligió qué podía ver NextMove y podía revocarlo en cualquier momento."
+  },
+  "customerStories.nextmove.glance.eyebrow": {
+    "message": "De un vistazo"
+  },
+  "customerStories.nextmove.challenge.eyebrow": {
+    "message": "El desafío"
+  },
+  "customerStories.nextmove.challenge.title": {
+    "message": "Financiar las carreteras cuando el impuesto a la gasolina deja de funcionar"
+  },
+  "customerStories.nextmove.challenge.p1": {
+    "message": "Durante un siglo, los conductores han pagado las carreteras mediante impuestos al combustible en la gasolinera. Ese modelo se está agotando. A medida que los vehículos son más eficientes y más de ellos son eléctricos, los conductores usan las mismas carreteras pagando menos impuesto al combustible, o nada."
+  },
+  "customerStories.nextmove.challenge.p2": {
+    "message": "El programa OReGO de Oregón, lanzado en 2015, fue el primer programa operativo de cobro por uso de carreteras (RUC) del país: los conductores pagan una tarifa por milla y reciben un crédito por el impuesto al combustible pagado. NextMove by Cintra, la empresa digital de Cintra, operador global de autopistas de peaje y carriles gestionados, ha sido administrador comercial de cuentas de OReGO y socio de ODOT en su Connected Vehicle Ecosystem."
+  },
+  "customerStories.nextmove.challenge.p3": {
+    "message": "Capturar y procesar reportes de kilometraje precisos de los vehículos es la parte más difícil de cualquier programa de cobro por uso de carreteras. Los programas han dependido de dispositivos enchufables o de reportes manuales del odómetro, y los conductores han expresado preocupación por la privacidad y la seguridad de los datos. Para escalar, un administrador de cuentas necesita un kilometraje a nivel de viaje, a prueba de manipulaciones, que funcione con distintas marcas y años de modelo y que el conductor decida compartir."
+  },
+  "customerStories.nextmove.howItWorked.eyebrow": {
+    "message": "El piloto"
+  },
+  "customerStories.nextmove.howItWorked.title": {
+    "message": "Cómo funcionó el piloto"
+  },
+  "customerStories.nextmove.howItWorked.p1": {
+    "message": "NextMove creó la aplicación del piloto y, junto con ODOT, demostró que el RUC es una alternativa comercial y técnicamente viable a los impuestos al combustible. DIMO fue convocado para probar una infraestructura alternativa para el RUC basada en blockchain: una única conexión abierta a los datos de cada vehículo, regida por el permiso del propietario."
+  },
+  "customerStories.nextmove.howItWorked.p2": {
+    "message": "En lugar de crear y mantener integraciones separadas para Kia, Subaru y Mini, NextMove se conectó a la plataforma única de DIMO basada en blockchain y obtuvo los mismos datos verificados de viajes y kilometraje de los tres autos."
+  },
+  "customerStories.nextmove.results.eyebrow": {
+    "message": "El resultado"
+  },
+  "customerStories.nextmove.results.title": {
+    "message": "Lo que mostraron tres autos"
+  },
+  "customerStories.nextmove.results.subtitle": {
+    "message": "En 31 días, la flota piloto de tres vehículos produjo:"
+  },
+  "customerStories.nextmove.quote.taylor": {
+    "message": "\"A medida que el RUC surge como un nuevo modelo para ayudar a financiar el mantenimiento y la construcción de la infraestructura vial, los ciudadanos le dan una alta prioridad a la privacidad. Nuestra colaboración con DIMO en este proyecto fue una excelente oportunidad para mostrar cómo blockchain puede satisfacer las necesidades de los conductores.\""
+  },
+  "customerStories.nextmove.quote.taylorRole": {
+    "message": "Operaciones, NextMove by Cintra"
+  },
+  "customerStories.nextmove.whereElse.eyebrow": {
+    "message": "Más allá del piloto"
+  },
+  "customerStories.nextmove.whereElse.title": {
+    "message": "Dónde más funciona esto"
+  },
+  "customerStories.nextmove.whereElse.subtitle": {
+    "message": "Fue una prueba pequeña de tres autos durante un mes, con pagos simulados. Aun así, recorrió el ciclo completo que necesita un programa de un departamento de transporte estatal: consentimiento del propietario, viajes verificados, tarifas por milla y pago. Los mismos componentes abren oportunidades para:"
+  },
+  "customerStories.nextmove.quote.khessin": {
+    "message": "\"El kilometraje es un dato personal. En este piloto, el propietario decidió quién lo veía y podía retirarlo en cualquier momento. Así es como debería funcionar el cobro por uso de carreteras, y es lo que los prestamistas, las aseguradoras y el próximo comprador necesitan antes de confiar en las millas de un auto.\""
+  },
+  "customerStories.nextmove.quote.khessinRole": {
+    "message": "CEO y cofundador, DIMO"
+  },
+  "customerStories.nextmove.cta.title": {
+    "message": "Construye sobre DIMO"
+  },
+  "customerStories.nextmove.cta.text": {
+    "message": "Explora la documentación y obtén una licencia de desarrollador en la DIMO Developer Console. Para saber más sobre el cobro por uso de carreteras y NextMove, visita NextPass Miles."
+  },
+  "customerStories.nextmove.cta.getDeveloperLicense": {
+    "message": "Obtener una licencia de desarrollador"
+  },
+  "customerStories.nextmove.cta.nextpassMiles": {
+    "message": "NextPass Miles de NextMove"
+  },
+  "customerStories.nextmove.meta.title": {
+    "message": "Piloto de cobro por uso de carreteras de NextMove by Cintra y el DOT de Oregón | DIMO"
+  },
+  "customerStories.nextmove.meta.description": {
+    "message": "Cómo NextMove by Cintra y el Departamento de Transporte de Oregón realizaron con DIMO un piloto de cobro por milla con datos de viaje verificados y autorizados por los propietarios de tres autos."
+  },
+  "customerStories.nextmove.meta.keywords": {
+    "message": "NextMove by Cintra, ODOT, OReGO, cobro por uso de carreteras, RUC, pago por milla, tarifa por kilometraje, caso de estudio DIMO, kilometraje verificado"
+  },
+  "customerStories.nextmove.schema.headline": {
+    "message": "Pagar por milla, verificado por el auto: el DOT de Oregón y NextMove by Cintra prueban el cobro por uso de carreteras con DIMO"
+  },
+  "customerStories.nextmove.body.home.name": {
+    "message": "Inicio"
+  },
+  "customerStories.nextmove.body.customerStories.name": {
+    "message": "Historias de clientes"
   }
 }

@@ -59,6 +59,7 @@
 ## Customer stories
 - [Grupo Kaufmann](https://dimo.org/customer-stories/grupo-kaufmann): a Latin American automotive group using DIMO across its dealership network.
 - [Emobi](https://dimo.org/customer-stories/emobi): fleet-ready ISO 15118 Plug & Charge built on DIMO vehicle identity.
+- [NextMove by Cintra](https://dimo.org/customer-stories/nextmove): a road usage charge (pay-per-mile) pilot for the Oregon Department of Transportation using verified, owner-permissioned trip data from DIMO.
 
 ## Compliance
 - [Connected Vehicle Data Compliance](https://dimo.org/compliance): how DIMO's architecture makes compliance a byproduct, not a retrofit.

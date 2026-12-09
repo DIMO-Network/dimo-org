@@ -480,6 +480,12 @@ export default function CustomNavbar({ dark = false }: CustomNavbarProps) {
                   >
                     Grupo Kaufmann
                   </Link>
+                  <Link
+                    to="/customer-stories/nextmove"
+                    className={styles.dropdownItem}
+                  >
+                    NextMove by Cintra
+                  </Link>
                 </div>
               </div>
             )}
@@ -756,6 +762,13 @@ export default function CustomNavbar({ dark = false }: CustomNavbarProps) {
                     onClick={closeMobileMenu}
                   >
                     Grupo Kaufmann
+                  </Link>
+                  <Link
+                    to="/customer-stories/nextmove"
+                    className={styles.mobileMenuItem}
+                    onClick={closeMobileMenu}
+                  >
+                    NextMove by Cintra
                   </Link>
                 </div>
 

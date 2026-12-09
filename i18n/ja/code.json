@@ -5500,5 +5500,206 @@
   },
   "footer.body.copyright": {
     "message": "© {year} DIMO® All rights reserved"
+  },
+  "customerStories.nextmove.stats.vehicles.label": {
+    "message": "参加車両"
+  },
+  "customerStories.nextmove.stats.manufacturers.label": {
+    "message": "1つの接続でつながったメーカー"
+  },
+  "customerStories.nextmove.stats.days.label": {
+    "message": "実走行の日数"
+  },
+  "customerStories.nextmove.stats.modelYears.label": {
+    "message": "最も古い車と最も新しい車の年式差"
+  },
+  "customerStories.nextmove.glance.partner.term": {
+    "message": "パートナー"
+  },
+  "customerStories.nextmove.glance.programOwner.term": {
+    "message": "プログラム主体"
+  },
+  "customerStories.nextmove.glance.programOwner.value": {
+    "message": "オレゴン州運輸局（ODOT）"
+  },
+  "customerStories.nextmove.glance.useCase.term": {
+    "message": "ユースケース"
+  },
+  "customerStories.nextmove.glance.useCase.value": {
+    "message": "道路利用課金（走行距離課金）"
+  },
+  "customerStories.nextmove.glance.pilotWindow.term": {
+    "message": "パイロット期間"
+  },
+  "customerStories.nextmove.glance.pilotWindow.value": {
+    "message": "2026年10月1日〜31日（1か月）"
+  },
+  "customerStories.nextmove.glance.vehicles.term": {
+    "message": "参加車両"
+  },
+  "customerStories.nextmove.glance.vehicles.value": {
+    "message": "3台（2023年式 Kia Telluride、2023年式 Subaru Outback、2010年式 Mini Cooper）"
+  },
+  "customerStories.nextmove.steps.enroll.title": {
+    "message": "登録と同意"
+  },
+  "customerStories.nextmove.steps.enroll.description": {
+    "message": "各参加者は車両をDIMOに接続し、パイロットに必要なデータに限定したアクセス権をNextMoveに付与しました。権限は車両オーナーが持ち、いつでも取り消せます。"
+  },
+  "customerStories.nextmove.steps.capture.title": {
+    "message": "検証済みトリップの記録"
+  },
+  "customerStories.nextmove.steps.capture.description": {
+    "message": "参加者の走行中、DIMOがトリップと走行距離を記録し、DIMOのAPIを通じてNextMoveに届けました。"
+  },
+  "customerStories.nextmove.steps.settle.title": {
+    "message": "計算と決済"
+  },
+  "customerStories.nextmove.steps.settle.description": {
+    "message": "NextMoveのプラットフォームが記録された走行距離にマイル単位の料金を適用し、模擬決済を処理しました。ODOTはオドメーターから取引までを一貫して確認できました。"
+  },
+  "customerStories.nextmove.results.verifiedTrips.title": {
+    "message": "検証済みトリップ"
+  },
+  "customerStories.nextmove.results.verifiedTrips.description": {
+    "message": "各車から記録したトリップ単位の走行距離を、オーナーの許可のもとNextMoveに提供。"
+  },
+  "customerStories.nextmove.results.simulatedPayments.title": {
+    "message": "道路利用料の模擬決済"
+  },
+  "customerStories.nextmove.results.simulatedPayments.description": {
+    "message": "走行したマイルごとに計算・処理。"
+  },
+  "customerStories.nextmove.results.oneDataModel.title": {
+    "message": "1つのデータモデルで3メーカー"
+  },
+  "customerStories.nextmove.results.oneDataModel.description": {
+    "message": "2023年式 Kia Telluride と 2023年式 Subaru Outback が、2010年式 Mini Cooper と同じデータモデルと同意フローで動作しました。メーカーは3社、年式の差は13年です。"
+  },
+  "customerStories.nextmove.useCases.rental": {
+    "message": "レンタカー会社は検証済みの走行距離で課金し、手作業のオドメーター確認の代わりにトリップ単位の記録で紛争を解決できます。"
+  },
+  "customerStories.nextmove.useCases.fleets": {
+    "message": "フリート、DSP、配送業者は、年式の異なる車両でも、ハードウェアを導入せずに走行距離の精算、税務報告、道路利用料を自動化できます。"
+  },
+  "customerStories.nextmove.useCases.lendersInsurers": {
+    "message": "金融機関や自動車保険会社は、オーナーが共有を選んだ検証済みの走行距離をもとに価格設定や引受審査を行えます。"
+  },
+  "customerStories.nextmove.useCases.builders": {
+    "message": "DIMOで開発するチームは、多くの車両への1つの接続、オーナーが管理する権限、検証済みデータ、組み込みの決済を利用できます。"
+  },
+  "customerStories.nextmove.hero.customerStory": {
+    "message": "導入事例"
+  },
+  "customerStories.nextmove.hero.title": {
+    "message": "走った分だけ支払う。{span}"
+  },
+  "customerStories.nextmove.hero.titleHighlight": {
+    "message": "距離はクルマが証明する"
+  },
+  "customerStories.nextmove.hero.subtitle": {
+    "message": "オレゴン州運輸局と NextMove by Cintra が DIMO で道路利用課金を検証"
+  },
+  "customerStories.nextmove.hero.date": {
+    "message": "2026年12月3日"
+  },
+  "customerStories.nextmove.hero.getDeveloperLicense": {
+    "message": "開発者ライセンスを取得"
+  },
+  "customerStories.nextmove.hero.readOurDocumentation": {
+    "message": "ドキュメントを読む"
+  },
+  "customerStories.nextmove.overview.lede": {
+    "message": "2026年10月、NextMove by Cintra はオレゴン州運輸局のために、DIMO 上で1か月間の道路利用課金パイロットを実施しました。3メーカーの3台がトリップを記録し、NextMove がそれに対してマイル単位の模擬決済を処理しました。各オーナーは NextMove が閲覧できる範囲を自ら選び、いつでも取り消すことができました。"
+  },
+  "customerStories.nextmove.glance.eyebrow": {
+    "message": "概要"
+  },
+  "customerStories.nextmove.challenge.eyebrow": {
+    "message": "課題"
+  },
+  "customerStories.nextmove.challenge.title": {
+    "message": "燃料税が機能しなくなったとき、道路の財源をどう確保するか"
+  },
+  "customerStories.nextmove.challenge.p1": {
+    "message": "1世紀にわたり、ドライバーは給油時の燃料税で道路の費用を負担してきました。そのモデルが崩れつつあります。車両の燃費が向上し、電気自動車が増えるにつれ、ドライバーは同じ道路を使いながら、支払う燃料税は減るか、まったくなくなっています。"
+  },
+  "customerStories.nextmove.challenge.p2": {
+    "message": "2015年に始まったオレゴン州の OReGO は、米国で初めて実運用された道路利用課金（RUC）プログラムです。ドライバーはマイル単位の料金を支払い、支払った燃料税分の控除を受けます。有料道路・マネージドレーンを世界で運営する Cintra のデジタル事業である NextMove by Cintra は、OReGO の商用アカウントマネージャーを務め、ODOT の Connected Vehicle Ecosystem のパートナーでもあります。"
+  },
+  "customerStories.nextmove.challenge.p3": {
+    "message": "車両から正確な走行距離を取得・処理することは、道路利用課金プログラムで最も難しい部分です。これまでのプログラムはプラグイン型デバイスや手動のオドメーター報告に頼っており、ドライバーからはプライバシーとデータセキュリティへの懸念が示されてきました。規模を拡大するには、改ざんに強く、メーカーや年式を問わず使え、ドライバー自身が共有を選んだトリップ単位の走行距離が必要です。"
+  },
+  "customerStories.nextmove.howItWorked.eyebrow": {
+    "message": "パイロット"
+  },
+  "customerStories.nextmove.howItWorked.title": {
+    "message": "パイロットの仕組み"
+  },
+  "customerStories.nextmove.howItWorked.p1": {
+    "message": "NextMove はパイロット用アプリケーションを構築し、ODOT とともに、RUC が燃料税に代わる商業的・技術的に実現可能な仕組みであることを示しました。DIMO は、RUC のためのブロックチェーン対応インフラの代替案を検証する役割を担いました。オーナーの許可のもとで管理される、各車両データへの単一でオープンな接続です。"
+  },
+  "customerStories.nextmove.howItWorked.p2": {
+    "message": "NextMove は Kia、Subaru、Mini それぞれに個別の連携を構築・保守する代わりに、DIMO の単一のブロックチェーン基盤プラットフォームに接続し、3台すべてから同じ形式の検証済みトリップ・走行距離データを取得しました。"
+  },
+  "customerStories.nextmove.results.eyebrow": {
+    "message": "成果"
+  },
+  "customerStories.nextmove.results.title": {
+    "message": "3台の車が示したこと"
+  },
+  "customerStories.nextmove.results.subtitle": {
+    "message": "31日間で、3台のパイロット車両から得られたもの："
+  },
+  "customerStories.nextmove.quote.taylor": {
+    "message": "「RUC が道路インフラの維持・建設を支える新たなモデルとして台頭する中、市民はプライバシーを非常に重視しています。今回の DIMO との協業は、ブロックチェーンがドライバーのニーズにどう応えられるかを示す絶好の機会でした。」"
+  },
+  "customerStories.nextmove.quote.taylorRole": {
+    "message": "NextMove by Cintra オペレーション担当"
+  },
+  "customerStories.nextmove.whereElse.eyebrow": {
+    "message": "パイロットの先へ"
+  },
+  "customerStories.nextmove.whereElse.title": {
+    "message": "ほかに活用できる分野"
+  },
+  "customerStories.nextmove.whereElse.subtitle": {
+    "message": "今回は3台・1か月・模擬決済による小規模なテストでした。それでも、州の運輸局のプログラムに必要な一連の流れ、つまりオーナーの同意、検証済みトリップ、マイル単位の料金設定、決済をすべて実行しました。同じ仕組みは次のような分野にも広がります："
+  },
+  "customerStories.nextmove.quote.khessin": {
+    "message": "「走行距離は個人データです。このパイロットでは、誰が見られるかをオーナーが決め、いつでも取り消すことができました。道路課金はこうあるべきですし、金融機関や保険会社、次の購入者が車の走行距離を信頼するために必要なのもこれです。」"
+  },
+  "customerStories.nextmove.quote.khessinRole": {
+    "message": "DIMO CEO 兼共同創業者"
+  },
+  "customerStories.nextmove.cta.title": {
+    "message": "DIMO で開発を始める"
+  },
+  "customerStories.nextmove.cta.text": {
+    "message": "ドキュメントを確認し、DIMO Developer Console で開発者ライセンスを取得しましょう。道路利用課金と NextMove について詳しくは NextPass Miles をご覧ください。"
+  },
+  "customerStories.nextmove.cta.getDeveloperLicense": {
+    "message": "開発者ライセンスを取得"
+  },
+  "customerStories.nextmove.cta.nextpassMiles": {
+    "message": "NextMove の NextPass Miles"
+  },
+  "customerStories.nextmove.meta.title": {
+    "message": "NextMove by Cintra とオレゴン州運輸局の道路利用課金パイロット | DIMO"
+  },
+  "customerStories.nextmove.meta.description": {
+    "message": "NextMove by Cintra とオレゴン州運輸局が、3台の車からオーナーの許可を得た検証済みトリップデータを使い、DIMO 上で走行距離課金のパイロットを実施した事例。"
+  },
+  "customerStories.nextmove.meta.keywords": {
+    "message": "NextMove by Cintra, ODOT, OReGO, 道路利用課金, RUC, 走行距離課金, DIMO 導入事例, 検証済み走行距離"
+  },
+  "customerStories.nextmove.schema.headline": {
+    "message": "走った分だけ支払う。距離はクルマが証明する：オレゴン州運輸局と NextMove by Cintra が DIMO で道路利用課金を検証"
+  },
+  "customerStories.nextmove.body.home.name": {
+    "message": "ホーム"
+  },
+  "customerStories.nextmove.body.customerStories.name": {
+    "message": "導入事例"
   }
 }
