@@ -5500,5 +5500,206 @@
   },
   "footer.body.copyright": {
     "message": "© {year} DIMO® 版權所有"
+  },
+  "customerStories.nextmove.stats.vehicles.label": {
+    "message": "參與車輛"
+  },
+  "customerStories.nextmove.stats.manufacturers.label": {
+    "message": "透過一個連線接入的製造商"
+  },
+  "customerStories.nextmove.stats.days.label": {
+    "message": "實際駕駛天數"
+  },
+  "customerStories.nextmove.stats.modelYears.label": {
+    "message": "最舊與最新車輛之間的車型年份差"
+  },
+  "customerStories.nextmove.glance.partner.term": {
+    "message": "合作夥伴"
+  },
+  "customerStories.nextmove.glance.programOwner.term": {
+    "message": "計畫負責單位"
+  },
+  "customerStories.nextmove.glance.programOwner.value": {
+    "message": "俄勒岡州交通部（ODOT）"
+  },
+  "customerStories.nextmove.glance.useCase.term": {
+    "message": "應用情境"
+  },
+  "customerStories.nextmove.glance.useCase.value": {
+    "message": "道路使用收費（依里程付費）"
+  },
+  "customerStories.nextmove.glance.pilotWindow.term": {
+    "message": "試辦期間"
+  },
+  "customerStories.nextmove.glance.pilotWindow.value": {
+    "message": "2026年10月1日至31日（一個月）"
+  },
+  "customerStories.nextmove.glance.vehicles.term": {
+    "message": "參與車輛"
+  },
+  "customerStories.nextmove.glance.vehicles.value": {
+    "message": "3輛（2023年式 Kia Telluride、2023年式 Subaru Outback、2010年式 Mini Cooper）"
+  },
+  "customerStories.nextmove.steps.enroll.title": {
+    "message": "註冊與授權"
+  },
+  "customerStories.nextmove.steps.enroll.description": {
+    "message": "每位參與者將車輛連接到 DIMO，並授予 NextMove 存取試辦所需資料的有限權限。權限歸車主所有，車主可隨時撤銷。"
+  },
+  "customerStories.nextmove.steps.capture.title": {
+    "message": "記錄經驗證的行程"
+  },
+  "customerStories.nextmove.steps.capture.description": {
+    "message": "參與者駕駛期間，DIMO 記錄行程與里程，並透過 DIMO 的 API 交付給 NextMove。"
+  },
+  "customerStories.nextmove.steps.settle.title": {
+    "message": "計費與結算"
+  },
+  "customerStories.nextmove.steps.settle.description": {
+    "message": "NextMove 的平台依記錄的里程收取每英里費用，並處理模擬付款。ODOT 取得了從里程表到交易的端到端視圖。"
+  },
+  "customerStories.nextmove.results.verifiedTrips.title": {
+    "message": "經驗證的行程"
+  },
+  "customerStories.nextmove.results.verifiedTrips.description": {
+    "message": "從每輛車記錄的行程層級里程，經車主許可交付給 NextMove。"
+  },
+  "customerStories.nextmove.results.simulatedPayments.title": {
+    "message": "模擬道路使用付款"
+  },
+  "customerStories.nextmove.results.simulatedPayments.description": {
+    "message": "依每英里行駛里程計算並處理。"
+  },
+  "customerStories.nextmove.results.oneDataModel.title": {
+    "message": "一個資料模型，三個品牌"
+  },
+  "customerStories.nextmove.results.oneDataModel.description": {
+    "message": "2023年式 Kia Telluride 和 2023年式 Subaru Outback 與 2010年式 Mini Cooper 使用相同的資料模型與授權流程——三家製造商，車型年份相差13年。"
+  },
+  "customerStories.nextmove.useCases.rental": {
+    "message": "租車公司可以依經驗證的里程計費，並以行程層級紀錄取代人工查看里程表來解決爭議。"
+  },
+  "customerStories.nextmove.useCases.fleets": {
+    "message": "車隊、DSP 與快遞業者無需部署硬體，即可在不同車齡的車輛上自動完成里程報銷、稅務申報與道路收費。"
+  },
+  "customerStories.nextmove.useCases.lendersInsurers": {
+    "message": "貸款機構與汽車保險公司可以依據車主選擇分享的經驗證里程進行定價與核保。"
+  },
+  "customerStories.nextmove.useCases.builders": {
+    "message": "任何以 DIMO 開發的團隊，都能獲得連接眾多車輛的單一介面、由車主控制的權限、經驗證的資料以及內建支付。"
+  },
+  "customerStories.nextmove.hero.customerStory": {
+    "message": "客戶案例"
+  },
+  "customerStories.nextmove.hero.title": {
+    "message": "依里程付費，{span}"
+  },
+  "customerStories.nextmove.hero.titleHighlight": {
+    "message": "由汽車驗證"
+  },
+  "customerStories.nextmove.hero.subtitle": {
+    "message": "俄勒岡州交通部與 NextMove by Cintra 如何在 DIMO 上測試道路使用收費"
+  },
+  "customerStories.nextmove.hero.date": {
+    "message": "2026年12月3日"
+  },
+  "customerStories.nextmove.hero.getDeveloperLicense": {
+    "message": "取得開發者授權"
+  },
+  "customerStories.nextmove.hero.readOurDocumentation": {
+    "message": "閱讀我們的說明文件"
+  },
+  "customerStories.nextmove.overview.lede": {
+    "message": "2026年10月，NextMove by Cintra 在 DIMO 上為俄勒岡州交通部進行了為期一個月的道路使用收費試辦。來自三家製造商的三輛車記錄了行程，NextMove 據此處理了依英里計費的模擬付款。每位車主自行選擇 NextMove 可以查看的內容，並可隨時撤銷。"
+  },
+  "customerStories.nextmove.glance.eyebrow": {
+    "message": "概覽"
+  },
+  "customerStories.nextmove.challenge.eyebrow": {
+    "message": "挑戰"
+  },
+  "customerStories.nextmove.challenge.title": {
+    "message": "當燃油稅失靈時，如何為道路籌措財源"
+  },
+  "customerStories.nextmove.challenge.p1": {
+    "message": "一個世紀以來，駕駛人透過加油時繳納的燃油稅為道路付費。這種模式正在瓦解。隨著車輛越來越省油、電動車越來越多，駕駛人使用同樣的道路，繳納的燃油稅卻越來越少，甚至為零。"
+  },
+  "customerStories.nextmove.challenge.p2": {
+    "message": "俄勒岡州的 OReGO 計畫於2015年啟動，是美國第一個實際運作的道路使用收費（RUC）計畫：駕駛人依英里繳費，並可抵扣已繳納的燃油稅。NextMove by Cintra 是全球收費公路與管理車道營運商 Cintra 旗下的數位事業，曾擔任 OReGO 的商業帳戶管理單位，也是 ODOT 車聯網生態系（Connected Vehicle Ecosystem）的合作夥伴。"
+  },
+  "customerStories.nextmove.challenge.p3": {
+    "message": "從車輛擷取並處理準確的里程報告，是任何道路使用收費計畫中最困難的部分。過去的計畫仰賴插入式裝置或人工回報里程表讀數，駕駛人也對隱私與資料安全表達疑慮。要擴大規模，帳戶管理單位需要防竄改的行程層級里程資料，它必須能跨品牌與車型年份使用，並由駕駛人自主選擇是否分享。"
+  },
+  "customerStories.nextmove.howItWorked.eyebrow": {
+    "message": "試辦"
+  },
+  "customerStories.nextmove.howItWorked.title": {
+    "message": "試辦如何運作"
+  },
+  "customerStories.nextmove.howItWorked.p1": {
+    "message": "NextMove 開發了試辦應用程式，並與 ODOT 一同證明 RUC 是在商業與技術上皆可行的燃油稅替代方案。DIMO 受邀測試一種以區塊鏈為基礎的 RUC 替代基礎設施：通往每輛車資料的單一開放連線，由車主的授權來管理。"
+  },
+  "customerStories.nextmove.howItWorked.p2": {
+    "message": "NextMove 不必為 Kia、Subaru 與 Mini 分別建置並維護整合，而是接入 DIMO 這一個以區塊鏈為基礎的平台，就從三輛車取得相同格式的經驗證行程與里程資料。"
+  },
+  "customerStories.nextmove.results.eyebrow": {
+    "message": "成果"
+  },
+  "customerStories.nextmove.results.title": {
+    "message": "三輛車帶來的結果"
+  },
+  "customerStories.nextmove.results.subtitle": {
+    "message": "在31天內，這支三輛車的試辦車隊產生了："
+  },
+  "customerStories.nextmove.quote.taylor": {
+    "message": "「隨著 RUC 成為資助道路基礎設施維護與建設的新模式，民眾高度重視隱私。我們與 DIMO 在這個專案上的合作，是展示區塊鏈如何滿足駕駛人需求的絕佳機會。」"
+  },
+  "customerStories.nextmove.quote.taylorRole": {
+    "message": "NextMove by Cintra 營運"
+  },
+  "customerStories.nextmove.whereElse.eyebrow": {
+    "message": "試辦之外"
+  },
+  "customerStories.nextmove.whereElse.title": {
+    "message": "還能用在哪裡"
+  },
+  "customerStories.nextmove.whereElse.subtitle": {
+    "message": "這是一次規模很小的測試：三輛車、一個月、模擬付款。但它完整走過了州交通部計畫所需的全流程：車主授權、經驗證的行程、依英里定價與付款。同樣的基礎能力也為以下領域帶來機會："
+  },
+  "customerStories.nextmove.quote.khessin": {
+    "message": "「里程是個人資料。在這次試辦中，由車主決定誰能看到它，並可隨時收回。道路收費就應該這樣運作，這也是貸款機構、保險公司與下一位買家在信任一輛車的里程之前所需要的。」"
+  },
+  "customerStories.nextmove.quote.khessinRole": {
+    "message": "DIMO 執行長暨共同創辦人"
+  },
+  "customerStories.nextmove.cta.title": {
+    "message": "以 DIMO 打造"
+  },
+  "customerStories.nextmove.cta.text": {
+    "message": "瀏覽說明文件，並在 DIMO Developer Console 取得開發者授權。如需進一步了解道路使用收費與 NextMove，請造訪 NextPass Miles。"
+  },
+  "customerStories.nextmove.cta.getDeveloperLicense": {
+    "message": "取得開發者授權"
+  },
+  "customerStories.nextmove.cta.nextpassMiles": {
+    "message": "NextMove 的 NextPass Miles"
+  },
+  "customerStories.nextmove.meta.title": {
+    "message": "NextMove by Cintra 與俄勒岡州交通部道路使用收費試辦 | DIMO"
+  },
+  "customerStories.nextmove.meta.description": {
+    "message": "NextMove by Cintra 與俄勒岡州交通部如何在 DIMO 上進行依里程收費試辦，使用來自三輛車、經車主授權的經驗證行程資料。"
+  },
+  "customerStories.nextmove.meta.keywords": {
+    "message": "NextMove by Cintra, ODOT, OReGO, 道路使用收費, RUC, 依里程付費, DIMO 客戶案例, 經驗證的里程"
+  },
+  "customerStories.nextmove.schema.headline": {
+    "message": "依里程付費，由汽車驗證：俄勒岡州交通部與 NextMove by Cintra 在 DIMO 上測試道路使用收費"
+  },
+  "customerStories.nextmove.body.home.name": {
+    "message": "首頁"
+  },
+  "customerStories.nextmove.body.customerStories.name": {
+    "message": "客戶案例"
   }
 }

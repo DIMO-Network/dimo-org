@@ -2609,6 +2609,207 @@
   "customerStories.grupoKaufmann.body.customerStories.name": {
     "message": "Customer Stories"
   },
+  "customerStories.nextmove.stats.vehicles.label": {
+    "message": "Vehicles enrolled"
+  },
+  "customerStories.nextmove.stats.manufacturers.label": {
+    "message": "Manufacturers on one connection"
+  },
+  "customerStories.nextmove.stats.days.label": {
+    "message": "Days of live driving"
+  },
+  "customerStories.nextmove.stats.modelYears.label": {
+    "message": "Model years between oldest and newest car"
+  },
+  "customerStories.nextmove.glance.partner.term": {
+    "message": "Partner"
+  },
+  "customerStories.nextmove.glance.programOwner.term": {
+    "message": "Program owner"
+  },
+  "customerStories.nextmove.glance.programOwner.value": {
+    "message": "Oregon Department of Transportation (ODOT)"
+  },
+  "customerStories.nextmove.glance.useCase.term": {
+    "message": "Use case"
+  },
+  "customerStories.nextmove.glance.useCase.value": {
+    "message": "Road usage charging (pay-per-mile)"
+  },
+  "customerStories.nextmove.glance.pilotWindow.term": {
+    "message": "Pilot window"
+  },
+  "customerStories.nextmove.glance.pilotWindow.value": {
+    "message": "October 1–31, 2026 (one month)"
+  },
+  "customerStories.nextmove.glance.vehicles.term": {
+    "message": "Vehicles enrolled"
+  },
+  "customerStories.nextmove.glance.vehicles.value": {
+    "message": "3 (2023 Kia Telluride, 2023 Subaru Outback, 2010 Mini Cooper)"
+  },
+  "customerStories.nextmove.steps.enroll.title": {
+    "message": "Enroll and consent"
+  },
+  "customerStories.nextmove.steps.enroll.description": {
+    "message": "Each participant connected their vehicle to DIMO and granted NextMove scoped access to the data the pilot needed. Permissions live with the vehicle owner, who can revoke them at any time."
+  },
+  "customerStories.nextmove.steps.capture.title": {
+    "message": "Capture verified trips"
+  },
+  "customerStories.nextmove.steps.capture.description": {
+    "message": "As participants drove, DIMO recorded trips and mileage and delivered them to NextMove through DIMO's APIs."
+  },
+  "customerStories.nextmove.steps.settle.title": {
+    "message": "Calculate and settle"
+  },
+  "customerStories.nextmove.steps.settle.description": {
+    "message": "NextMove's platform applied a per-mile charge to recorded miles and processed simulated payments. ODOT got an end-to-end view from odometer to transaction."
+  },
+  "customerStories.nextmove.results.verifiedTrips.title": {
+    "message": "Verified trips"
+  },
+  "customerStories.nextmove.results.verifiedTrips.description": {
+    "message": "Trip-level mileage recorded from each car and delivered to NextMove with the owner’s permission."
+  },
+  "customerStories.nextmove.results.simulatedPayments.title": {
+    "message": "Simulated road usage payments"
+  },
+  "customerStories.nextmove.results.simulatedPayments.description": {
+    "message": "Calculated and processed per mile driven."
+  },
+  "customerStories.nextmove.results.oneDataModel.title": {
+    "message": "One data model, three makes"
+  },
+  "customerStories.nextmove.results.oneDataModel.description": {
+    "message": "A 2023 Kia Telluride and a 2023 Subaru Outback ran through the same data model and consent flow as a 2010 Mini Cooper, three manufacturers and 13 model years apart."
+  },
+  "customerStories.nextmove.useCases.rental": {
+    "message": "Car rental companies can bill by the verified mile and settle disputes with trip-level records instead of manual odometer checks."
+  },
+  "customerStories.nextmove.useCases.fleets": {
+    "message": "Fleets, DSPs and couriers can automate mileage reimbursement, tax reporting and road charges across mixed-age vehicles without a hardware rollout."
+  },
+  "customerStories.nextmove.useCases.lendersInsurers": {
+    "message": "Lenders and car insurance providers can price and underwrite on verified mileage that the owner chooses to share."
+  },
+  "customerStories.nextmove.useCases.builders": {
+    "message": "Any team building on DIMO gets one connection to many vehicles, owner-controlled permissions, verified data and built-in payments."
+  },
+  "customerStories.nextmove.hero.customerStory": {
+    "message": "Customer Story"
+  },
+  "customerStories.nextmove.hero.title": {
+    "message": "Paying by the mile, {span}"
+  },
+  "customerStories.nextmove.hero.titleHighlight": {
+    "message": "verified by the car"
+  },
+  "customerStories.nextmove.hero.subtitle": {
+    "message": "How Oregon DOT and NextMove by Cintra tested road usage charging on DIMO"
+  },
+  "customerStories.nextmove.hero.date": {
+    "message": "December 3, 2026"
+  },
+  "customerStories.nextmove.hero.getDeveloperLicense": {
+    "message": "Get a Developer License"
+  },
+  "customerStories.nextmove.hero.readOurDocumentation": {
+    "message": "Read Our Documentation"
+  },
+  "customerStories.nextmove.overview.lede": {
+    "message": "In October 2026, NextMove by Cintra ran a one-month road usage charge pilot for the Oregon Department of Transportation on DIMO. Three cars from three manufacturers recorded trips and NextMove processed simulated per-mile payments against them. Each owner chose what NextMove could see and could revoke it at any time."
+  },
+  "customerStories.nextmove.glance.eyebrow": {
+    "message": "At a Glance"
+  },
+  "customerStories.nextmove.challenge.eyebrow": {
+    "message": "The Challenge"
+  },
+  "customerStories.nextmove.challenge.title": {
+    "message": "Funding roads when the gas tax stops working"
+  },
+  "customerStories.nextmove.challenge.p1": {
+    "message": "For a century, drivers have paid for roads via fuel taxes at the pump. That model is eroding. As vehicles get more efficient and more of them go electric, drivers use the same roads while paying less fuel tax, or none."
+  },
+  "customerStories.nextmove.challenge.p2": {
+    "message": "Oregon's OReGO program, launched in 2015, was the first operational road usage charge (RUC) program in the country: drivers pay a per-mile fee and get credit for fuel tax paid. NextMove by Cintra, the digital venture of global toll road and managed lane operator Cintra, has served as a commercial account manager for OReGO and as ODOT's partner on its Connected Vehicle Ecosystem."
+  },
+  "customerStories.nextmove.challenge.p3": {
+    "message": "Capturing and processing accurate mileage reports from vehicles is the hardest part of any road usage charge program. Programs have leaned on plug-in devices or manual odometer reporting, and drivers have raised privacy and data security as concerns. To scale, an account manager needs tamper-resistant, trip-level mileage that works across makes and model years and that the driver chooses to share."
+  },
+  "customerStories.nextmove.howItWorked.eyebrow": {
+    "message": "The Pilot"
+  },
+  "customerStories.nextmove.howItWorked.title": {
+    "message": "How the pilot worked"
+  },
+  "customerStories.nextmove.howItWorked.p1": {
+    "message": "NextMove built the pilot application and, with ODOT, demonstrated that RUC is a commercially and technically viable alternative to fuel taxes. DIMO was enlisted to test a blockchain-enabled infrastructure alternative for RUC: a single, open connection to each vehicle's data, governed by the owner's permission."
+  },
+  "customerStories.nextmove.howItWorked.p2": {
+    "message": "Instead of building and maintaining separate integrations for Kia, Subaru and Mini, NextMove connected to DIMO's single blockchain-driven platform and got the same verified trip and mileage data from all three cars."
+  },
+  "customerStories.nextmove.results.eyebrow": {
+    "message": "The Outcome"
+  },
+  "customerStories.nextmove.results.title": {
+    "message": "What three cars showed"
+  },
+  "customerStories.nextmove.results.subtitle": {
+    "message": "Over 31 days, the three-vehicle pilot fleet produced:"
+  },
+  "customerStories.nextmove.quote.taylor": {
+    "message": "\"As RUC emerges as a new model to help fund the maintenance and construction of road infrastructure, citizens are placing a high priority on privacy. Our partnership with DIMO on this project was an excellent opportunity to show how blockchain can meet the needs of drivers.\""
+  },
+  "customerStories.nextmove.quote.taylorRole": {
+    "message": "Operations, NextMove by Cintra"
+  },
+  "customerStories.nextmove.whereElse.eyebrow": {
+    "message": "Beyond the Pilot"
+  },
+  "customerStories.nextmove.whereElse.title": {
+    "message": "Where else this works"
+  },
+  "customerStories.nextmove.whereElse.subtitle": {
+    "message": "This was a small test of three cars for one month, with simulated payments. It still ran the full loop a state department of transportation program needs: owner consent, verified trips, per-mile pricing and payment. The same building blocks open up opportunities for:"
+  },
+  "customerStories.nextmove.quote.khessin": {
+    "message": "\"Mileage is personal data. In this pilot the owner decided who saw it and could take that back at any time. That's how road charging should work, and it's what lenders, insurers and the next buyer need before they trust a car's miles.\""
+  },
+  "customerStories.nextmove.quote.khessinRole": {
+    "message": "CEO and Co-founder, DIMO"
+  },
+  "customerStories.nextmove.cta.title": {
+    "message": "Build on DIMO"
+  },
+  "customerStories.nextmove.cta.text": {
+    "message": "Explore the docs and get a developer license in the DIMO Developer Console. To learn more about road usage charging and NextMove, see NextPass Miles."
+  },
+  "customerStories.nextmove.cta.getDeveloperLicense": {
+    "message": "Get a Developer License"
+  },
+  "customerStories.nextmove.cta.nextpassMiles": {
+    "message": "NextPass Miles by NextMove"
+  },
+  "customerStories.nextmove.meta.title": {
+    "message": "NextMove by Cintra and Oregon DOT Road Usage Charge Pilot | DIMO"
+  },
+  "customerStories.nextmove.meta.description": {
+    "message": "How NextMove by Cintra and the Oregon Department of Transportation ran a pay-per-mile road usage charge pilot on DIMO with verified, owner-permissioned trip data from three cars."
+  },
+  "customerStories.nextmove.meta.keywords": {
+    "message": "NextMove by Cintra, ODOT, OReGO, road usage charge, RUC, pay-per-mile, mileage-based user fee, DIMO case study, verified mileage"
+  },
+  "customerStories.nextmove.schema.headline": {
+    "message": "Paying by the mile, verified by the car: Oregon DOT and NextMove by Cintra test road usage charging on DIMO"
+  },
+  "customerStories.nextmove.body.home.name": {
+    "message": "Home"
+  },
+  "customerStories.nextmove.body.customerStories.name": {
+    "message": "Customer Stories"
+  },
   "industries.dealerships.meta.industryName": {
     "message": "Dealerships"
   },
