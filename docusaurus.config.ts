@@ -166,7 +166,9 @@ const config: Config = {
       async postBuild({ outDir }) {
         if (englishBuild) return;
         await Promise.all(
-          ROOT_ONLY_FILES.map(file => rm(join(outDir, file), { force: true }))
+          ROOT_ONLY_FILES.map(file =>
+            rm(join(outDir, file), { recursive: true, force: true })
+          )
         );
       },
     }),

@@ -10,6 +10,8 @@ export const DOCS_LINKS = {
   dimoMcpServer: '/docs/build/building-with-ai/dimo-mcp-server',
   lowCodeIntegrations: '/docs/build/building-with-tools/low-code-integrations',
   cheatSheet: '/img/cheat-sheet.png',
+  // The DIMO University intro video is embedded on the docs intro page.
+  dimoUniversity: '/docs',
 } as const;
 
 // External links
@@ -20,7 +22,6 @@ export const EXTERNAL_LINKS = {
   github: 'https://github.com/DIMO-Network',
   blogs: 'https://dimo.org/blog',
   discord: 'https://chat.dimo.org',
-  dimoUniversity: 'https://youtu.be/nktm5m9LhIU',
   dimoMobile: 'https://dimo.co',
   dimoJapan: 'https://dimojapan.com/',
   dune: 'https://dune.com/dimo_network/dimo-protocol',

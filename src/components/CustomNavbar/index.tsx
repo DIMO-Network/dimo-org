@@ -454,13 +454,12 @@ export default function CustomNavbar({ dark = false }: CustomNavbarProps) {
                       Developer Blog
                     </Translate>
                   </Link>
-                  <Link
-                    to={LINKS.external.dimoUniversity}
+                  <EnglishLink
+                    to={LINKS.docs.dimoUniversity}
                     className={styles.dropdownItem}
-                    target="_blank"
                   >
                     DIMO University
-                  </Link>
+                  </EnglishLink>
                 </div>
                 <div className={styles.dropdownSection}>
                   <div className={styles.dropdownSectionTitle}>
@@ -741,14 +740,13 @@ export default function CustomNavbar({ dark = false }: CustomNavbarProps) {
                       Developer Blog
                     </Translate>
                   </Link>
-                  <Link
-                    to={LINKS.external.dimoUniversity}
+                  <EnglishLink
+                    to={LINKS.docs.dimoUniversity}
                     className={styles.mobileMenuItem}
                     onClick={closeMobileMenu}
-                    target="_blank"
                   >
                     DIMO University
-                  </Link>
+                  </EnglishLink>
                   <Link
                     to="/customer-stories/emobi"
                     className={styles.mobileMenuItem}

@@ -12,6 +12,8 @@ export const ROOT_ONLY_FILES = [
   'llms-full.txt',
   'robots.txt',
   '76f8c4f00079ad25232b07d92e357b8d.txt',
+  // Self-hosted docs videos; docs are English-only.
+  'video',
 ];
 
 // Whether this Docusaurus build is for English (the docs/blog locale).
