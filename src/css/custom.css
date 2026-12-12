@@ -721,7 +721,8 @@ div[role='tabpanel'] > .theme-code-block:first-child {
   margin-top: 1rem;
 }
 
-.videoWrapper iframe {
+.videoWrapper iframe,
+.videoWrapper video {
   position: absolute;
   top: 0;
   left: 0;

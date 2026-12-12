@@ -978,7 +978,6 @@ export default function Home(): ReactNode {
                   'https://github.com/DIMO-Network',
                   'https://x.com/dimo_network',
                   'https://www.linkedin.com/company/dimo-network',
-                  'https://www.youtube.com/@dimo_network',
                   'https://medium.com/dimo-network',
                 ],
                 contactPoint: {

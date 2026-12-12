@@ -194,9 +194,9 @@ function Footer(): ReactNode {
                 </Link>
               </li>
               <li>
-                <Link to={LINKS.external.dimoUniversity} target="_blank">
+                <EnglishLink to={LINKS.docs.dimoUniversity}>
                   DIMO University
-                </Link>
+                </EnglishLink>
               </li>
               <li>
                 <Link to={LINKS.external.status} target="_blank">

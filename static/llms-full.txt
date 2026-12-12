@@ -811,15 +811,13 @@ both the [DIMO Connect Client SDK](/docs/build/building-with-tools/client-sdk-di
 Deploying an app literally takes you less than **60 seconds**.
 
 ## How It Works
-	width="560" 
-	height="315" 
-	src="https://www.youtube.com/embed/xGdE8GgZ1iI?si=HA_tz5lrWdJlUfT0" 
-	title="YouTube video player" 
-	frameborder="0" 
-	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-	referrerpolicy="strict-origin-when-cross-origin" 
-	allowfullscreen
-></iframe>
+    src="/video/dimo-developer-kit.mp4"
+    poster="/video/dimo-developer-kit.jpg"
+    title="Building on Replit with DIMO"
+    controls
+    playsInline
+    preload="metadata"
+  ></video>
 
 		Powered by Replit, you simply start by [forking the GitHub repository](https://github.com/DIMO-Network/dimo-developer-kit) directly.
 			href="https://github.com/dimo-network/dimo-developer-kit"
@@ -7840,7 +7838,7 @@ Choosing the right vehicle data platform? Here's an honest comparison to help yo
 
 ### DIMO vs Smartcar
 
-**Smartcar** is a vehicle API platform focused on basic connected car functionality. Everyday Electric acquired it in October 2026.
+**[Smartcar](https://smartcar.com)** is a vehicle API platform focused on basic connected car functionality. Everyday Electric acquired it in October 2026.
 
 #### When to Choose DIMO
 
@@ -7870,7 +7868,7 @@ Choose Smartcar if:
 
 ### DIMO vs High Mobility
 
-**High Mobility** is a vehicle connectivity API for the European market (EU and UK).
+**[High Mobility](https://www.high-mobility.com)** is a vehicle connectivity API for the European market (EU and UK).
 
 #### When to Choose DIMO
 
@@ -7897,7 +7895,7 @@ Choose High Mobility if:
 
 ### DIMO vs One Auto API
 
-**One Auto API** is a vehicle data API that combines multiple data providers.
+**[One Auto API](https://www.oneautoapi.com)** is a vehicle data API that combines multiple data providers.
 
 #### When to Choose DIMO
 
@@ -8276,12 +8274,13 @@ Let's begin by going through how this site works so you can get the most out of 
 				We've added these best practices or warning blocks to facilitate learning.
 			:::
       Follow along with our DIMO University video series.
-          src="https://www.youtube.com/embed/nktm5m9LhIU?si=ZFJdiIEcoTBnaZ4d"
-          title="YouTube video player"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-        ></iframe>
+          src="/video/dimo-university-intro.mp4"
+          poster="/video/dimo-university-intro.jpg"
+          title="DIMO University: Intro to DIMO"
+          controls
+          playsInline
+          preload="metadata"
+        ></video>
 			Interact with images (by hovering over) and widgets to learn more about details.
           src="/img/dimo-logos.webp"
           alt="DIMO Logos"
