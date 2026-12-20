@@ -158,6 +158,12 @@ const config: Config = {
 
   themes: ['@docusaurus/theme-mermaid'],
 
+  customFields: {
+    // Cloudflare Turnstile site key for the lead forms (public by design).
+    // Unset: forms submit without a Turnstile token.
+    turnstileSiteKey: process.env.TURNSTILE_SITE_KEY ?? '',
+  },
+
   plugins: [
     // static/ is copied into every locale build; llms.txt, llms-full.txt and
     // robots.txt are English and only mean anything at the root.

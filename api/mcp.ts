@@ -77,6 +77,10 @@ function fetchDoc(index: DocEntry[], url: string): string | null {
 }
 
 const EMBEDDING_MODEL = 'text-embedding-3-small';
+// Each search_docs call is one paid embeddings request, so its input is kept
+// to what a search query needs.
+export const MAX_QUERY_LENGTH = 500;
+const MAX_URL_LENGTH = 2048;
 const INDEX_PATH = join(process.cwd(), 'static', 'mcp-index.json');
 
 let cachedIndex: DocEntry[] | null = null;
@@ -105,7 +109,12 @@ function buildServer(): McpServer {
       description:
         'Search the DIMO developer documentation and return the most relevant pages, ranked by relevance.',
       inputSchema: {
-        query: z.string().describe('Natural-language search query'),
+        query: z
+          .string()
+          .trim()
+          .min(1)
+          .max(MAX_QUERY_LENGTH)
+          .describe('Natural-language search query'),
         top_k: z
           .number()
           .int()
@@ -150,7 +159,10 @@ function buildServer(): McpServer {
       title: 'Fetch a DIMO doc',
       description: 'Fetch the full markdown content of a DIMO doc by its URL.',
       inputSchema: {
-        url: z.string().describe('The doc URL, as returned by search_docs'),
+        url: z
+          .string()
+          .max(MAX_URL_LENGTH)
+          .describe('The doc URL, as returned by search_docs'),
       },
     },
     async ({ url }) => {
@@ -170,10 +182,32 @@ function buildServer(): McpServer {
   return server;
 }
 
+// One HTTP request carries one JSON-RPC message. MCP dropped batching in
+// protocol version 2025-06-18; accepting arrays would let a single request
+// (one hit against the per-IP rate limit) fan out into many paid searches.
+export function isBatch(body: unknown): boolean {
+  if (Array.isArray(body)) return true;
+  if (typeof body === 'string') return body.trimStart().startsWith('[');
+  return false;
+}
+
 export default async function handler(
   req: IncomingMessage & { body?: unknown },
   res: ServerResponse
 ) {
+  if (isBatch(req.body)) {
+    res.statusCode = 400;
+    res.setHeader('Content-Type', 'application/json');
+    res.end(
+      JSON.stringify({
+        jsonrpc: '2.0',
+        error: { code: -32600, message: 'Batch requests are not supported' },
+        id: null,
+      })
+    );
+    return;
+  }
+
   const server = buildServer();
   const transport = new StreamableHTTPServerTransport({
     sessionIdGenerator: undefined,
