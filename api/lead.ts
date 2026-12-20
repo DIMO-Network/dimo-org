@@ -11,10 +11,29 @@ type VercelResponse = ServerResponse & {
 };
 
 const MIN_FILL_TIME_MS = 1500;
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// Plain addresses only. Twenty's REST filter syntax gives meaning to commas,
+// quotes, brackets and parentheses, so none of them may reach a filter.
+const EMAIL_RE =
+  /^[A-Za-z0-9._%+'-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
 const TWENTY_API_URL =
   process.env.TWENTY_API_URL || 'https://api.twenty.com/rest';
 const TWENTY_API_KEY = process.env.TWENTY_API_KEY;
+const TURNSTILE_SECRET_KEY = process.env.TURNSTILE_SECRET_KEY;
+const TURNSTILE_VERIFY_URL =
+  'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+const TURNSTILE_ACTION = 'lead';
+const TURNSTILE_HOSTNAMES = new Set(['dimo.org', 'www.dimo.org']);
+
+// Identity fields over these lengths are rejected; free text is cut short.
+const MAX_LENGTHS = {
+  name: 120,
+  email: 254,
+  phone: 40,
+  company: 120,
+  turnstileToken: 2048,
+} as const;
+const MAX_DETAILS_LENGTH = 5000;
+const MAX_PRODUCTS_LENGTH = 500;
 
 type LeadSource = 'newsletter' | 'chatbot' | 'enterprise';
 
@@ -28,10 +47,92 @@ interface LeadPayload {
   source: LeadSource;
   honeypot: string;
   formStartedAt: number;
+  turnstileToken?: string;
 }
 
 function isValidEmail(email: string): boolean {
-  return EMAIL_RE.test(email.trim());
+  return email.length <= MAX_LENGTHS.email && EMAIL_RE.test(email);
+}
+
+const isOptionalString = (value: unknown) =>
+  value === undefined || value === null || typeof value === 'string';
+
+// Rejects anything that isn't the shape the site's forms send, then trims and
+// caps the free-text fields. Returns null when the submission is malformed.
+export function normalizePayload(raw: unknown): LeadPayload | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+  const p = raw as Record<string, unknown>;
+  if (typeof p.name !== 'string' || typeof p.email !== 'string') return null;
+  for (const key of [
+    'phone',
+    'company',
+    'details',
+    'products',
+    'honeypot',
+    'turnstileToken',
+  ]) {
+    if (!isOptionalString(p[key])) return null;
+  }
+  const str = (value: unknown) => (typeof value === 'string' ? value : '');
+  const payload: LeadPayload = {
+    name: p.name.trim(),
+    email: p.email.trim().toLowerCase(),
+    phone: str(p.phone).trim() || undefined,
+    company: sanitizeCompanyName(str(p.company)) || undefined,
+    details: str(p.details).slice(0, MAX_DETAILS_LENGTH),
+    products: str(p.products).slice(0, MAX_PRODUCTS_LENGTH),
+    source: p.source as LeadSource,
+    honeypot: str(p.honeypot),
+    formStartedAt: typeof p.formStartedAt === 'number' ? p.formStartedAt : 0,
+    turnstileToken: str(p.turnstileToken) || undefined,
+  };
+  if (
+    payload.name.length > MAX_LENGTHS.name ||
+    (payload.phone?.length ?? 0) > MAX_LENGTHS.phone ||
+    (payload.company?.length ?? 0) > MAX_LENGTHS.company ||
+    (payload.turnstileToken?.length ?? 0) > MAX_LENGTHS.turnstileToken
+  ) {
+    return null;
+  }
+  return payload;
+}
+
+// Company names go into a quoted Twenty filter value: drop the characters
+// that could close the quote or escape out of it, and control characters.
+export function sanitizeCompanyName(name: string): string {
+  // eslint-disable-next-line no-control-regex
+  return name.replace(/["\\\u0000-\u001f\u007f]/g, '').trim();
+}
+
+// Cloudflare Turnstile. Required once TURNSTILE_SECRET_KEY is set; until then
+// the endpoint keeps the honeypot and fill-time checks only.
+export async function verifyTurnstile(token: string | undefined) {
+  if (!TURNSTILE_SECRET_KEY) return true;
+  if (!token) return false;
+  try {
+    const res = await fetch(TURNSTILE_VERIFY_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        secret: TURNSTILE_SECRET_KEY,
+        response: token,
+      }),
+    });
+    if (!res.ok) return false;
+    const outcome = (await res.json()) as {
+      success?: boolean;
+      action?: string;
+      hostname?: string;
+    };
+    return (
+      outcome.success === true &&
+      outcome.action === TURNSTILE_ACTION &&
+      TURNSTILE_HOSTNAMES.has(outcome.hostname ?? '')
+    );
+  } catch (err) {
+    console.error('Turnstile verification failed:', err);
+    return false;
+  }
 }
 
 async function twentyFetch(path: string, init: RequestInit) {
@@ -216,9 +317,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return;
   }
 
-  const payload = req.body as LeadPayload | undefined | null;
+  const payload = normalizePayload(req.body);
 
-  if (!payload || typeof payload !== 'object') {
+  if (!payload) {
     res.status(400).json({ error: 'Invalid submission' });
     return;
   }
@@ -250,8 +351,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     res.status(400).json({ error: 'Missing required fields.' });
     return;
   }
+  if (!(await verifyTurnstile(payload.turnstileToken))) {
+    res.status(400).json({ error: 'Invalid submission' });
+    return;
+  }
 
-  const email = payload.email.trim().toLowerCase();
+  const email = payload.email;
 
   try {
     let personId = await findPersonIdByEmail(email);
