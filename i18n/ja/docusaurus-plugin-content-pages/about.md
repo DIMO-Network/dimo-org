@@ -54,3 +54,5 @@ Universityでコンピューターサイエンスの学位を取得し、2021年
   [お問い合わせページ](/contact)をご覧ください。
 - **コミュニティ：**
   [Discord](https://chat.dimo.org)と[GitHub](https://github.com/DIMO-Network)でお待ちしています。
+- **DIMOで開発するファウンダーの方：**
+  資金調達の際は、RaiseHuntで[あなたのステージに投資する投資家](https://raisehunt.com/investors)を確認できます。

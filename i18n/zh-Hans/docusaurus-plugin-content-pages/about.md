@@ -46,3 +46,4 @@ University计算机科学学位，2021年以CTO身份联合创立DIMO，并于20
 - **开发者**：请从<EnglishLink to="/docs">文档</EnglishLink>或[Developer Console](https://console.dimo.org/sign-in)开始。
 - **合作伙伴与企业**：请访问我们的[联系页面](/contact)。
 - **社区**：欢迎加入我们的[Discord](https://chat.dimo.org)和[GitHub](https://github.com/DIMO-Network)。
+- **基于DIMO构建产品的创始人**：融资时，RaiseHunt会告诉你[哪些投资人投资你所处的阶段](https://raisehunt.com/investors)。
