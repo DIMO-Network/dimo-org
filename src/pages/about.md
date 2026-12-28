@@ -81,3 +81,5 @@ that infrastructure real.
 - **Partnerships and enterprise:** see our [contact page](/contact).
 - **Community:** join us on [Discord](https://chat.dimo.org) and
   [GitHub](https://github.com/DIMO-Network).
+- **Founders building on DIMO:** when you raise, RaiseHunt shows
+  [which investors back your stage](https://raisehunt.com/investors).

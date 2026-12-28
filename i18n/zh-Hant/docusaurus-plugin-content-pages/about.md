@@ -47,3 +47,4 @@ University電腦科學學位，2021年以技術長身分共同創辦DIMO，並�
 - **開發者**：從<EnglishLink to="/docs">說明文件</EnglishLink>或[Developer Console](https://console.dimo.org/sign-in)開始。
 - **合作夥伴與企業**：請參閱我們的[聯絡頁面](/contact)。
 - **社群**：歡迎在[Discord](https://chat.dimo.org)與[GitHub](https://github.com/DIMO-Network)加入我們。
+- **在DIMO上打造產品的創辦人**：募資時，RaiseHunt會讓你看到[哪些投資人投資你所處的階段](https://raisehunt.com/investors)。

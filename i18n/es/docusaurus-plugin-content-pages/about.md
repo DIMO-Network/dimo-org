@@ -86,3 +86,5 @@ DIMO se fundó en 2021 para hacer realidad esa infraestructura.
 - **Alianzas y empresas:** visita nuestra [página de contacto](/contact).
 - **Comunidad:** únete a nosotros en [Discord](https://chat.dimo.org) y
   [GitHub](https://github.com/DIMO-Network).
+- **Fundadores que construyen sobre DIMO:** cuando levantes capital, RaiseHunt
+  te muestra [qué inversores apoyan tu etapa](https://raisehunt.com/investors).
